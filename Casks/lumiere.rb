@@ -7,7 +7,7 @@ cask "lumiere" do
   desc "Local video library with TMDB metadata and VLC playback"
   homepage "https://github.com/shineexxx/lumiere"
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
   depends_on arch: :arm64
 
   app "Lumiere.app"
