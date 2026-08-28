@@ -1,6 +1,6 @@
 cask "lumiere" do
-  version "1.3.0"
-  sha256 "b0695dd8f5b0476abe26a45d597a5f7602900e638f3d379f0477e5216d722493"
+  version "1.4.0"
+  sha256 "9d5c72991f1fd1fe41e7ebe80fc1ccf7e4c97599f106f646780e9d5e2b8db24d"
 
   url "https://github.com/shineexxx/lumiere/releases/download/v#{version}/Lumiere-#{version}.dmg"
   name "Lumière"
